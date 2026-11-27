@@ -1,0 +1,15 @@
+{
+  "name": "MISO & SHOYU PRICE TRACKER — 미소·쇼유 가격",
+  "short_name": "미소쇼유",
+  "description": "한국(SSG·롯데마트 제타·홈플러스)과 일본(AEON·ライフ·西友) 대형마트 온라인몰의 미소·쇼유 가격을 매일 모아 비교해요",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#5a2a17",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
